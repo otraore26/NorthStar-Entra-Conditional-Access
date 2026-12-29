@@ -92,7 +92,7 @@ The ticketing system supports:
 
 ### Access the Ticketing System
 
-[📥 Download NorthStar IAM Ticketing System](./NorthStar-Ticket-Desk.html?raw=true)
+[🎫 Open the NorthStar IAM Ticketing System](https://northstar-iam-lab-ot26.royalrook4096.chatgpt.site/)
 
 ---
 
