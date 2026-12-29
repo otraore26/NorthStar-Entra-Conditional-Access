@@ -227,17 +227,28 @@ This transition allows the organization to implement customized authentication r
 
 <img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Microsoft%20Entra%20security%20defaults%20privacy%20edit.png">
 
-Step 8 – Verify Conditional Access Policy Creation
-After creating the policy, I returned to Microsoft Entra ID → Conditional Access → Policies to verify that the policy was successfully created.
+### Step 8 – Verify Conditional Access Policy Creation
 
-I confirmed the presence of four Microsoft-managed policies and one custom Conditional Access policy.
-Policy Name	Created By	Status
-Block legacy authentication	Microsoft	🟢 On
-Multifactor authentication for Azure Management	Microsoft	🟢 On
-Multifactor authentication for all users	Microsoft	🟢 On
-Multifactor authentication for admins	Microsoft	🟢 On
-CA-001-Require-MFA-HR	User	🟢 Report-only
-The custom Conditional Access policy was successfully created and placed in Report-only mode for evaluation before enforcement.
+After creating the policy, I navigated to **Microsoft Entra ID → Conditional Access → Policies** to verify that the custom policy was successfully created.
+
+I confirmed that four Microsoft-managed policies were enabled and one custom Conditional Access policy was configured in **Report-only** mode.
+
+#### Conditional Access Policy Overview
+
+| Policy Name | Created By | Status |
+|---|---|---|
+| Block legacy authentication | Microsoft | 🟢 On |
+| Multifactor authentication for Azure Management | Microsoft | 🟢 On |
+| Multifactor authentication for all users | Microsoft | 🟢 On |
+| Multifactor authentication for admins | Microsoft | 🟢 On |
+| CA-001-Require-MFA-HR | User | 🟡 Report-only |
+
+#### Validation Results
+
+- ✅ Successfully created the custom Conditional Access policy.
+- ✅ Verified that all four Microsoft-managed policies were enabled.
+- ✅ Confirmed that the HR-specific policy was in Report-only mode.
+- ✅ Verified the policy was ready for testing before enforcement.
 
 <img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Privacy-edited%20Conditional%20Access%20policies.png">
 
