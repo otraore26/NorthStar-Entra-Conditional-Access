@@ -581,6 +581,63 @@ restrictions based on the approved countries.
 
 #### Implementation Evidence
 
+#### Step 9 – Configure Network and Geographic Access Restrictions
+
+After verifying the Office 365 target resource assignment,
+I proceeded to configure the network conditions that
+determine where Finance department employees can access
+corporate resources.
+
+**Assignments → Network → Configure**
+
+I performed the following actions.
+
+1. Selected **Network**.
+2. Set **Configure** to **Yes**.
+3. Selected the **Include** tab.
+4. Selected **Any network or location**.
+5. Navigated to the **Exclude** tab.
+6. Selected **Selected networks and locations**.
+7. Opened the **Select networks** window.
+8. Located the previously created named location
+   **Allowed-Countries-USA-Cyprus**.
+
+The intended network configuration is shown below.
+
+| Configuration | Details |
+|---|---|
+| Network Configuration | Enabled |
+| Include | Any network or location |
+| Exclude | Selected networks and locations |
+| Named Location | Allowed-Countries-USA-Cyprus |
+| Location Type | Countries (IP) |
+| Approved Country 1 | 🇺🇸 United States |
+| Approved Country 2 | 🇨🇾 Cyprus |
+| Policy Mode | 🟡 Report-only |
+
+By including all network locations and excluding only the
+approved named location, the policy is designed to block
+Office 365 access from unauthorized countries once the
+Block access grant control is configured and enforced.
+
+#### Expected Access Behavior
+
+| Geographic Location | Expected Result |
+|---|---|
+| 🇺🇸 United States | 🟢 Excluded from geographic block |
+| 🇨🇾 Cyprus | 🟢 Excluded from geographic block |
+| 🇨🇦 Canada | 🔴 Blocked |
+| 🇫🇷 France | 🔴 Blocked |
+| 🇬🇧 United Kingdom | 🔴 Blocked |
+| 🌍 All Other Countries | 🔴 Blocked |
+| Unknown Locations | 🔴 Blocked |
+
+This configuration supports the organization's Zero Trust
+security strategy by evaluating the network location of
+each sign-in request and restricting access to sensitive
+financial resources based on approved geographic locations.
+
+#### Implementation Evidence
 ---
 
 
