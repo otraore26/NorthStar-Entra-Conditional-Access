@@ -785,7 +785,48 @@ Conditional Access What If tool and reviewing Microsoft
 Entra ID sign-in logs before enabling enforcement.
 
 #### Implementation Evidence
+#### Step 16 – Investigate Authentication and Sign-In Details
 
+After reviewing Karen Mills' sign-in activity, I selected
+the authentication event to perform a detailed investigation
+and evaluate access from Cyprus, an approved geographic
+location under the Conditional Access policy.
+
+**Microsoft Entra ID → Users → Sign-in logs → Activity Details → Basic info**
+
+#### Authentication Event Details
+
+| Configuration | Details |
+|---|---|
+| User | Karen Mills |
+| Department | Finance |
+| Security Group | Finance-Users |
+| Sign-In Date | December 29, 2026 |
+| Sign-In Time | 8:26:56 PM |
+| Application | Azure Portal |
+| Resource | Azure Resource Manager |
+| Authentication Requirement | Multifactor Authentication (MFA) |
+| Authentication Status | 🟢 Success |
+| MFA Requirement | 🟢 Satisfied |
+| Approved Test Location | 🇨🇾 Cyprus |
+| Geographic Access Validation | 🟡 Pending |
+
+#### Expected Geographic Access Behavior
+
+Cyprus is included in the approved named location
+**Allowed-Countries-USA-Cyprus**.
+
+Karen Mills should be able to access Office 365 from
+Cyprus, provided that all other applicable authentication
+and security requirements are satisfied.
+
+| Geographic Location | Expected Result |
+|---|---|
+| 🇺🇸 United States | 🟢 Permitted by geographic policy |
+| 🇨🇾 Cyprus | 🟢 Permitted by geographic policy |
+| 🌍 All Other Countries | 🔴 Blocked upon enforcement |
+
+#### Implementation Evidence
 ---
 
 
