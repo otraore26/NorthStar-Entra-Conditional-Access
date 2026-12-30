@@ -498,6 +498,52 @@ After validating the group assignment, I proceeded to
 **Target resources** to configure Office 365 as the
 application protected by the policy.
 
+
+#### Step 7 – Configure Target Resources (Office 365)
+
+After verifying the Finance-Users security group assignment,
+I proceeded to configure the cloud resources that would be
+protected by the Conditional Access policy.
+
+**Assignments → Target resources → Resources (formerly cloud apps)**
+
+I performed the following actions.
+
+1. Selected **Target resources**.
+2. Selected **Resources (formerly cloud apps)**.
+3. Selected the **Include** tab.
+4. Selected **Select resources**.
+5. Clicked **Select specific resources**.
+6. Located and selected **Office 365**.
+7. Verified that Office 365 appeared under **Selected (1)**.
+8. Clicked **Select** to confirm the resource assignment.
+
+| Configuration | Details |
+|---|---|
+| Policy Name | CA-002-Block-Outside-USA-Cyprus |
+| Security Group | Finance-Users |
+| Resource Type | Cloud Applications |
+| Target Resource | Office 365 |
+| Total Resources Selected | 1 |
+| Selection Status | 🟢 Selected |
+| Policy Mode | 🟡 Report-only |
+
+I selected Office 365 because Finance department employees
+use Microsoft cloud services to communicate, collaborate,
+and access sensitive payroll and financial information.
+
+The selected resource includes services such as:
+
+- Microsoft Exchange Online
+- Microsoft SharePoint Online
+- Microsoft Teams
+- Microsoft OneDrive for Business
+
+Targeting Office 365 aligns the Conditional Access policy
+with the business requirements while limiting its impact
+on unrelated enterprise applications.
+
+#### Implementation Evidence
 ---
 
 
