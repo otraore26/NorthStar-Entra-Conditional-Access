@@ -313,6 +313,45 @@ access restrictions.
 
 
 ---
+#### Step 2 – Access Microsoft Entra Conditional Access
+
+After verifying Karen Mills' membership in the Finance-Users
+security group, I navigated to the Microsoft Entra Conditional
+Access dashboard to review the existing security policies.
+
+**Microsoft Entra ID → Conditional Access → Overview**
+
+I reviewed the Policy Summary to establish a baseline before
+implementing the new geographic access restriction.
+
+The dashboard displayed the following configuration.
+
+| Policy Status | Count |
+|---|---|
+| 🟢 Enabled | 4 |
+| 🟡 Report-only | 1 |
+| 🔴 Disabled | 0 |
+| Total Policies | 5 |
+
+I also confirmed that no existing Conditional Access policies
+were configured with a Named Location condition.
+
+| Security Configuration | Details |
+|---|---|
+| Microsoft-Managed Policies | 4 |
+| Policies Using Named Locations | 0 |
+| Users Without Policy Coverage (Last 7 Days) | 3 |
+
+Reviewing the existing Conditional Access environment helped
+establish the current security posture and identify potential
+policy conflicts before implementing the geographic access
+restriction for the Finance department.
+
+Under the **Manage** section, I selected **Named locations**
+to begin configuring the approved countries.
+
+
+
 
 ### Scenario 03 – The Replacement Laptop
 
