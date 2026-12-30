@@ -258,8 +258,8 @@ I confirmed that four Microsoft-managed policies were enabled and one custom Con
 
 ### Scenario 02 – Payroll from Abroad
 
-James Whitfield, a Finance Coordinator, is traveling internationally
-when his manager requests an urgent payroll correction.
+Karen Mills, a Finance Coordinator, is traveling internationally
+when her manager requests an urgent payroll correction.
 
 Management requests geographic access restrictions to protect
 sensitive financial information.
