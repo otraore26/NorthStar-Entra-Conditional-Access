@@ -465,6 +465,38 @@ security group automatically fall within the policy's scope.
 It also prevents the geographic restriction from affecting
 users outside the Finance-Users security group.
 
+#### Step 6 – Verify Finance Security Group Assignment
+
+After selecting the Finance-Users security group, I returned
+to the Conditional Access policy configuration page to verify
+that the group was successfully included.
+
+Under **Assignments → Users → Include**, I confirmed that
+the Finance-Users security group was listed and that the
+policy displayed **Specific users included**.
+
+| Configuration | Details |
+|---|---|
+| Policy Name | CA-002-Block-Outside-USA-Cyprus |
+| Assignment Type | Users and groups |
+| Include | Select users and groups |
+| Security Group | Finance-Users |
+| Total Groups Selected | 1 |
+| Total Group Members | 5 |
+| Assignment Status | 🟢 Verified |
+| Policy Mode | 🟡 Report-only |
+
+Verifying the security group assignment ensured that the
+intended Finance department employees, including Karen Mills,
+were within the scope of the Conditional Access policy.
+
+I also confirmed that no additional security groups or
+individual users were selected, reducing the risk of
+unintended access restrictions across other departments.
+
+After validating the group assignment, I proceeded to
+**Target resources** to configure Office 365 as the
+application protected by the policy.
 
 ---
 
