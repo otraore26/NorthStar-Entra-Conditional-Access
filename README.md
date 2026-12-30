@@ -312,7 +312,6 @@ access restrictions.
 #### Implementation Evidence
 
 
----
 #### Step 2 – Access Microsoft Entra Conditional Access
 
 After verifying Karen Mills' membership in the Finance-Users
@@ -350,7 +349,43 @@ restriction for the Finance department.
 Under the **Manage** section, I selected **Named locations**
 to begin configuring the approved countries.
 
+#### Step 3 – Navigate to Named Locations
 
+After reviewing the existing Conditional Access policies,
+I navigated to the Named locations section to configure
+the geographic access restrictions requested by management.
+
+**Microsoft Entra ID → Conditional Access → Named locations**
+
+Under the **All Named Locations** tab, I confirmed that
+no named locations had previously been configured in
+the environment.
+
+| Configuration | Details |
+|---|---|
+| Existing Named Locations | 0 |
+| Location Type | Countries/Regions |
+| Approved Country 1 | 🇺🇸 United States |
+| Approved Country 2 | 🇨🇾 Cyprus |
+| Intended Named Location | Allowed-Countries-USA-Cyprus |
+
+Named locations allow administrators to define geographic
+regions or IP address ranges that can be referenced in
+Conditional Access policies.
+
+To meet the business requirements, I selected
+**+ Countries location** to begin creating a named location
+containing the United States and Cyprus.
+
+This configuration will allow me to exclude the approved
+countries from the geographic blocking policy applied to
+the Finance-Users security group.
+
+#### Implementation Evidence
+
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Privacy-edited%20Conditional%20Access%20policies.png">
+
+---
 
 
 ### Scenario 03 – The Replacement Laptop
@@ -374,7 +409,7 @@ when accessing corporate resources.
 | Status | 🟡 Planned |
 
 #### Implementation Evidence
-
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Privacy-edited%20Conditional%20Access%20policies.png">
 Pending implementation.
 
 ---
