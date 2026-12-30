@@ -735,6 +735,57 @@ This approach allows me to:
 
 #### Implementation Evidence
 
+#### Step 12 – Verify Conditional Access Policy Creation
+
+After creating the Conditional Access policy, I returned
+to the Policies dashboard to verify that the new policy
+was successfully created and saved in Microsoft Entra ID.
+
+**Microsoft Entra ID → Conditional Access → Policies**
+
+I confirmed the presence of six Conditional Access policies,
+including four Microsoft-managed policies and two custom
+policies created for NorthStar Medical Group.
+
+| Policy Name | Created By | Status |
+|---|---|---|
+| Block legacy authentication | Microsoft | 🟢 On |
+| Multifactor authentication for Azure Management | Microsoft | 🟢 On |
+| Multifactor authentication for all users | Microsoft | 🟢 On |
+| Multifactor authentication for admins | Microsoft | 🟢 On |
+| CA-001-Require-MFA-HR | User | 🟡 Report-only |
+| CA-002-Block-Outside-USA-Cyprus | User | 🟡 Report-only |
+
+#### Policy Deployment Summary
+
+| Configuration | Details |
+|---|---|
+| Ticket ID | CHG0010052 |
+| Policy Name | CA-002-Block-Outside-USA-Cyprus |
+| Department | Finance |
+| Security Group | Finance-Users |
+| Target Resource | Office 365 |
+| Approved Countries | United States and Cyprus |
+| Grant Control | Block access |
+| Creation Date | December 29, 2026 |
+| Policy Creation | 🟢 Successful |
+| Deployment Mode | 🟡 Report-only |
+| Enforcement | Pending Validation |
+
+The newly created Conditional Access policy was successfully
+deployed in Report-only mode.
+
+This deployment approach allows me to evaluate sign-in
+activity, identify potential policy misconfigurations,
+and assess the impact of geographic access restrictions
+without disrupting legitimate business operations.
+
+The next phase involves validating the policy using the
+Conditional Access What If tool and reviewing Microsoft
+Entra ID sign-in logs before enabling enforcement.
+
+#### Implementation Evidence
+
 ---
 
 
