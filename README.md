@@ -638,6 +638,103 @@ each sign-in request and restricting access to sensitive
 financial resources based on approved geographic locations.
 
 #### Implementation Evidence
+
+#### Step 10 – Configure Grant Controls (Block Access)
+
+After configuring the network conditions, I proceeded to
+configure the grant controls that determine how Microsoft
+Entra ID handles sign-in attempts matching the policy
+conditions.
+
+**Conditional Access → Access controls → Grant**
+
+I performed the following actions.
+
+1. Selected **Grant** under Access controls.
+2. Selected **Block access**.
+3. Reviewed the selected grant control.
+4. Clicked **Select** to confirm the configuration.
+
+| Configuration | Details |
+|---|---|
+| Policy Name | CA-002-Block-Outside-USA-Cyprus |
+| Security Group | Finance-Users |
+| Target Resource | Office 365 |
+| Network | Any network or location |
+| Approved Countries | United States and Cyprus |
+| Grant Control | 🔴 Block access |
+| Session Controls | Not configured |
+| Policy Mode | 🟡 Report-only |
+
+I selected **Block access** to prevent Finance department
+employees from accessing Office 365 resources from
+unauthorized geographic locations once the policy is enforced.
+
+This security control helps protect sensitive corporate
+information, including:
+
+- Employee payroll records
+- Confidential financial documents
+- Banking and payment information
+- Corporate email communications
+- Sensitive financial reports
+
+I maintained the policy in **Report-only** mode to evaluate
+its potential impact and identify unintended access
+restrictions before enabling enforcement.
+
+#### Step 11 – Review Conditional Access Policy Configuration
+
+After configuring the Block access grant control, I reviewed
+the Conditional Access policy settings before creating the
+policy in Microsoft Entra ID.
+
+I reviewed the user assignments, target resources, network
+conditions, grant controls, and policy deployment mode.
+
+**Microsoft Entra ID → Conditional Access → New Policy**
+
+| Configuration | Details |
+|---|---|
+| Policy Name | CA-002-Block-Outside-USA-Cyprus |
+| Security Group | Finance-Users |
+| Target Resource | Office 365 |
+| Network | Any network or location |
+| Network Exclusions | 2 selected |
+| Approved Countries | United States and Cyprus |
+| Conditions | 1 condition selected |
+| Grant Control | 🔴 Block access |
+| Session Controls | None |
+| Enable Policy | 🟡 Report-only |
+
+#### Pre-Deployment Review
+
+Before deploying the policy, I reviewed the following
+configuration items.
+
+- ✅ Finance-Users security group selected.
+- ✅ Office 365 selected as the target resource.
+- ✅ Network conditions configured.
+- ⚠️ Additional network exclusion requires review.
+- ✅ Block access grant control configured.
+- ✅ Report-only mode selected.
+
+#### Why Report-Only Mode?
+
+I selected **Report-only** mode to evaluate the potential
+impact of the Conditional Access policy before enforcing
+geographic access restrictions.
+
+This approach allows me to:
+
+- Monitor sign-in activity without interrupting business operations.
+- Identify potential policy misconfigurations.
+- Evaluate legitimate and unauthorized sign-in attempts.
+- Reduce the risk of accidental user lockouts.
+- Validate policy behavior before enforcement.
+
+#### Implementation Evidence
+
 ---
 
 
