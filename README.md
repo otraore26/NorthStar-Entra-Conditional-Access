@@ -544,6 +544,43 @@ with the business requirements while limiting its impact
 on unrelated enterprise applications.
 
 #### Implementation Evidence
+
+#### Step 8 – Verify Office 365 Target Resource Assignment
+
+After selecting Office 365, I returned to the Conditional
+Access policy configuration page to verify that the target
+resource was successfully included.
+
+**Assignments → Target resources → Include**
+
+I confirmed that Office 365 appeared under **Select specific
+resources** and that the Target resources section displayed
+**1 resource included**.
+
+| Configuration | Details |
+|---|---|
+| Policy Name | CA-002-Block-Outside-USA-Cyprus |
+| Security Group | Finance-Users |
+| Resource Type | Resources (formerly cloud apps) |
+| Target Resource | Office 365 |
+| Total Resources Included | 1 |
+| Resource Assignment | 🟢 Verified |
+| Policy Mode | 🟡 Report-only |
+
+Verifying the target resource assignment ensured that the
+geographic access restriction was scoped to Office 365
+applications used by Finance department employees.
+
+I also confirmed that no additional cloud resources were
+selected, reducing the risk of unintended access restrictions
+on unrelated business applications.
+
+After validating the target resource assignment, I proceeded
+to the **Network** section to configure geographic access
+restrictions based on the approved countries.
+
+#### Implementation Evidence
+
 ---
 
 
