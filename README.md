@@ -429,6 +429,43 @@ for testing and validation before enforcement.
 
 #### Implementation Evidence
 
+
+#### Step 5 – Assign the Finance Security Group
+
+After opening the **Select users and groups** window,
+I located and selected the **Finance-Users** security group
+to define the scope of the Conditional Access policy.
+
+I performed the following actions.
+
+1. Located the **Finance-Users** security group.
+2. Checked the box next to **Finance-Users**.
+3. Verified that the group appeared under **Selected (1)**.
+4. Clicked **Select** to confirm the assignment.
+
+| Configuration | Details |
+|---|---|
+| Policy Name | CA-002-Block-Outside-USA-Cyprus |
+| Assignment Type | Users and groups |
+| Security Group | Finance-Users |
+| Department | Finance |
+| Total Group Members | 5 |
+| Affected User | Karen Mills |
+| Individual User Assignment | None |
+| Selection Status | 🟢 Selected |
+
+I selected the Finance-Users security group instead of
+assigning the policy individually to Karen Mills.
+
+This group-based approach simplifies identity and access
+management, reduces administrative overhead, and ensures
+that future employees added to the Finance department's
+security group automatically fall within the policy's scope.
+
+It also prevents the geographic restriction from affecting
+users outside the Finance-Users security group.
+
+
 ---
 
 
