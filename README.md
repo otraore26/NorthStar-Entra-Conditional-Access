@@ -278,7 +278,38 @@ Office 365 access to the United States and Cyprus.
 | Status | 🟢 Completed |
 
 #### Implementation Evidence
+#### Step 1 – Verify Finance Security Group Membership
 
+Before implementing the geographic access restriction, I verified
+that Karen Mills was a member of the Finance-Users security group
+in Microsoft Entra ID.
+
+I navigated to the following location:
+
+**Microsoft Entra ID → Groups → Finance-Users → Members**
+
+Under the Direct members tab, I confirmed that the security group
+contained five members, including Karen Mills.
+
+| Full Name | Object Type | Membership Status |
+|---|---|---|
+| David Chen | User | 🟢 Verified |
+| James Whitfield | User | 🟢 Verified |
+| Karen Mills | User | 🟢 Verified |
+| Lisa Park | User | 🟢 Verified |
+| Robert Hayes | User | 🟢 Verified |
+
+Verifying group membership ensured that Karen Mills was within
+the intended scope of the Conditional Access policy.
+
+Using group-based assignments simplifies identity lifecycle
+management and ensures that future employees added to the
+Finance-Users security group inherit the same geographic
+access restrictions.
+
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Privacy-edited%20Conditional%20Access%20policies.png">
+
+#### Implementation Evidence
 
 
 ---
