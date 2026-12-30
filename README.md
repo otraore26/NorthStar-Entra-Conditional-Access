@@ -785,7 +785,7 @@ Conditional Access What If tool and reviewing Microsoft
 Entra ID sign-in logs before enabling enforcement.
 
 #### Implementation Evidence
-#### Step 16 – Investigate Authentication and Sign-In Details
+#### Step 13 – Investigate Authentication and Sign-In Details
 
 After reviewing Karen Mills' sign-in activity, I selected
 the authentication event to perform a detailed investigation
@@ -827,6 +827,77 @@ and security requirements are satisfied.
 | 🌍 All Other Countries | 🔴 Blocked upon enforcement |
 
 #### Implementation Evidence
+
+#### Step 14 – Review Sign-In Activity and MFA Authentication
+
+After identifying Karen Mills' international sign-in activity,
+I opened the authentication event to investigate additional
+details and verify that the organization's authentication
+requirements were satisfied.
+
+**Microsoft Entra ID → Users → Sign-in logs → Activity Details → Basic info**
+
+I reviewed the authentication status, MFA requirements,
+user identity, application, and target resource information.
+
+#### Authentication Details
+
+| Configuration | Details |
+|---|---|
+| User | Karen Mills |
+| Department | Finance |
+| Security Group | Finance-Users |
+| Sign-In Date | December 29, 2026 |
+| Sign-In Time | 8:26:56 PM |
+| Application | Azure Portal |
+| Resource | Azure Resource Manager |
+| Authentication Requirement | Multifactor Authentication (MFA) |
+| Authentication Status | 🟢 Successful |
+| MFA Requirement | 🟢 Satisfied |
+| User Type | Member |
+| Continuous Access Evaluation | No |
+| Approved Countries | 🇺🇸 United States and 🇨🇾 Cyprus |
+| Sign-In Log Review | 🟢 Completed |
+
+#### Authentication Findings
+
+During the investigation, I identified the following
+authentication message.
+
+> MFA requirement satisfied by claim in the token.
+
+This message indicates that Microsoft Entra ID recognized
+an existing MFA claim within the authentication token,
+satisfying the multifactor authentication requirement
+without requiring an additional MFA prompt for this event.
+
+#### Validation Summary
+
+- ✅ Verified Karen Mills' user account.
+- ✅ Confirmed Finance-Users security group membership.
+- ✅ Confirmed successful user authentication.
+- ✅ Confirmed that the MFA requirement was satisfied.
+- ✅ Identified the application and target resource.
+- ✅ Reviewed international sign-in activity.
+- ✅ Verified Conditional Access policy creation.
+- ✅ Confirmed successful deployment in Report-only mode.
+- ✅ Completed the sign-in log investigation.
+
+#### Security Assessment
+
+This investigation demonstrated my ability to analyze
+Microsoft Entra ID sign-in logs, verify authentication
+requirements, investigate international access activity,
+and review Conditional Access configurations.
+
+The authentication review confirmed that Karen Mills
+successfully satisfied the organization's MFA requirements.
+
+Geographic enforcement for Office 365 requires separate
+validation through the Conditional Access policy results.
+
+#### Implementation Evidence
+
 ---
 
 
