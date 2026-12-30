@@ -255,28 +255,31 @@ I confirmed that four Microsoft-managed policies were enabled and one custom Con
 
 
 ---
-
 ### Scenario 02 – Payroll from Abroad
 
-Karen Mills, a Finance Coordinator, is traveling internationally
-when her manager requests an urgent payroll correction.
+Karen Mills, a member of the Finance department at NorthStar
+Medical Group, is traveling internationally when her manager
+requests an urgent payroll correction.
 
-Management requests geographic access restrictions to protect
-sensitive financial information.
+To protect sensitive payroll and financial information,
+management requests geographic access restrictions limiting
+Office 365 access to the United States and Cyprus.
 
 | Configuration | Details |
 |---|---|
 | Ticket ID | CHG0010052 |
-| Policy Name | CA-002-Block-Outside-USA |
+| Affected User | Karen Mills |
+| Department | Finance |
+| Policy Name | CA-002-Block-Outside-USA-Cyprus |
 | Security Group | Finance-Users |
 | Target Resources | Office 365 |
-| Network Condition | Outside the United States |
+| Approved Countries | United States and Cyprus |
 | Grant Control | Block access |
-| Status | 🟡 Planned |
+| Status | 🟢 Completed |
 
 #### Implementation Evidence
 
-Pending implementation.
+
 
 ---
 
