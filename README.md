@@ -385,6 +385,50 @@ the Finance-Users security group.
 
 <img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Privacy-edited%20Conditional%20Access%20policies.png">
 
+#### Step 4 – Create a New Conditional Access Policy
+
+After creating and verifying the approved named location,
+I navigated back to the Conditional Access dashboard to
+create a new policy for the Finance department.
+
+**Microsoft Entra ID → Conditional Access → Create new policy**
+
+I entered the following policy name.
+
+**CA-002-Block-Outside-USA-Cyprus**
+
+I followed a standardized naming convention to simplify
+policy identification, administration, troubleshooting,
+and auditing.
+
+| Configuration | Details |
+|---|---|
+| Policy Name | CA-002-Block-Outside-USA-Cyprus |
+| Policy ID | CA-002 |
+| Policy Purpose | Geographic Access Restrictions |
+| Assignment Type | Users and groups |
+| Include | Select users and groups |
+| Intended Security Group | Finance-Users |
+| Initial Policy Mode | 🟡 Report-only |
+
+Under **Assignments → Users**, I performed the following actions.
+
+1. Selected **Users and groups**.
+2. Selected the **Include** tab.
+3. Selected **Select users and groups**.
+4. Checked the **Users and groups** option.
+5. Clicked **0 users and groups selected** to open the
+   group selection window.
+
+I chose a group-based assignment to limit the scope of the
+policy to Finance department employees and prevent unintended
+access restrictions for other departments.
+
+I also maintained the policy in **Report-only** mode to allow
+for testing and validation before enforcement.
+
+#### Implementation Evidence
+
 ---
 
 
