@@ -351,8 +351,7 @@ to begin configuring the approved countries.
 
 #### Implementation Evidence
 
-<img width="1000" alt="image" src="">
-<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/e686b79ab41281df9fab8d17869a9030249b7892/Images/Northstar%20conditional%20access%20planning.png">
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/4b356d895b76779f997f42fca60339f25ac3b100/Images/Dashboard%20screenshot%20with%20blurred%20account%20details%20(1).png">
 
 
 #### Step 3 – Navigate to Named Locations
@@ -389,7 +388,7 @@ the Finance-Users security group.
 
 #### Implementation Evidence
 
-<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Privacy-edited%20Conditional">
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/4b356d895b76779f997f42fca60339f25ac3b100/Images/3-1%20Name-Location-Overview.webp">
 
 #### Step 4 – Create a New Conditional Access Policy
 
