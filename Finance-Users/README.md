@@ -678,51 +678,59 @@ validation through the Conditional Access policy results.
 
 #### Implementation Evidence
 <img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/14-Karen%20Mills-Sign-In-Details.webp">
----
 
+### Step 15 – Investigate Geographic Sign-In Activity
 
-### Scenario 03 – The Replacement Laptop
+To evaluate the geographic access restrictions, I reviewed
+the Microsoft Entra ID sign-in logs for Karen Mills, a member
+of the Finance-Users security group.
 
-Priya Patel receives a replacement laptop following a hardware
-failure. During device preparation, the IT department discovers
-that BitLocker encryption and other security configurations
-remain incomplete.
+I navigated to:
 
-Management requests that IT employees use compliant devices
-when accessing corporate resources.
+**Microsoft Entra ID → Users → Sign-in logs**
 
-| Configuration | Details |
+I performed the following actions.
+
+1. Located Karen Mills' interactive sign-in event.
+2. Opened the sign-in activity details.
+3. Selected the Location tab.
+4. Reviewed the source IP address and geographic location.
+5. Compared the detected location against the approved countries.
+
+#### Sign-In Investigation Findings
+
+| Attribute | Details |
 |---|---|
-| Ticket ID | CHG0010053 |
-| Policy Name | CA-003-Require-Compliant-Device |
-| Security Group | IT-Users |
-| Target Resources | Office 365 |
-| Device Management | Microsoft Intune |
-| Grant Control | Require compliant device |
-| Status | 🟡 Planned |
+| User | Karen Mills |
+| Department | Finance |
+| Security Group | Finance-Users |
+| Sign-In Date | December 29, 2026 |
+| Detected City | Mersin |
+| Detected Country | 🇹🇷 Türkiye |
+| Country Code | TR |
+| Source IP Address | Redacted |
+| Approved Countries | 🇺🇸 United States and 🇨🇾 Cyprus |
+| Geographic Compliance | 🔴 Outside Approved Locations |
+| Policy Evaluation | 🟡 Pending Verification |
+
+#### Investigation Results
+
+Microsoft Entra ID identified the source IP address as
+originating from Mersin, Türkiye.
+
+Since Türkiye is outside the approved geographic locations,
+this sign-in represents a useful test case for evaluating
+location-based Conditional Access restrictions.
+
+The next step is to review the Conditional Access and
+Report-only tabs to determine whether the configured
+policy evaluated the authentication request as expected.
 
 #### Implementation Evidence
-<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Privacy-edited%20Conditional%20Access%20policies.png">
-Pending implementation.
 
-#### Step 15 – Final Implementation Summary and Ticket Resolution
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/01ba6d499c2148037c3750a8c12ce3abee6793c4/Images/15-Karen-Mills-aGeographic-Location.webp">
 
-Following the implementation and review of the Conditional
-Access policy, I documented the configuration, authentication
-findings, and geographic sign-in investigation.
 
-#### Implementation Summary
 
-| Configuration | Status |
-|---|---|
-| Finance Group Membership Verification | ⚫ Completed |
-| Named Location Creation | ⚫ Completed |
-| Conditional Access Policy Creation | ⚫ Completed |
-| Finance Security Group Assignment | ⚫ Completed |
-| Office 365 Resource Assignment | ⚫ Completed |
-| Network Configuration | ⚫ Configured |
-| Block Access Grant Control | ⚫ Configured |
-| Report-Only Deployment | ⚫ Successful |
-| MFA Authentication Verification | ⚫ Successful |
-| Sign-In Log Investigation | ⚫ Completed |
-| Conditional Access Evaluation Review | ⚫ Co
+---
+
