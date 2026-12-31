@@ -307,10 +307,10 @@ management and ensures that future employees added to the
 Finance-Users security group inherit the same geographic
 access restrictions.
 
-<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Privacy-edited%20Conditional%20Access%20policies.png">
 
 #### Implementation Evidence
 
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/bdae7baacbe5df6873fbd7f7540329e77347d72f/Images/1-Verify-Finance-Group-Membership.png">
 
 #### Step 2 – Access Microsoft Entra Conditional Access
 
@@ -349,6 +349,10 @@ restriction for the Finance department.
 Under the **Manage** section, I selected **Named locations**
 to begin configuring the approved countries.
 
+#### Implementation Evidence
+
+<img width="1000" alt="image" src="">
+
 #### Step 3 – Navigate to Named Locations
 
 After reviewing the existing Conditional Access policies,
@@ -383,7 +387,7 @@ the Finance-Users security group.
 
 #### Implementation Evidence
 
-<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Privacy-edited%20Conditional%20Access%20policies.png">
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Privacy-edited%20Conditional">
 
 #### Step 4 – Create a New Conditional Access Policy
 
