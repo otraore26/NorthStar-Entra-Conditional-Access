@@ -155,7 +155,7 @@ Sandra Torres	Human Resources
 Sarah Johnson	Human Resources
 This verification ensured that Sarah Johnson and the other HR employees were included in the intended policy scope.
 
-<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Dashboard%20header%20with%20redacted%20account%20details.png">
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/5bd163dcd61cb96463d0bff592829d06a85c3c19/Images/Dashboard%20screenshot%20with%20blurred%20account%20details%20(1).png">
 
 Step 3 – Create the Conditional Access Policy and Assign the HR Security Group
 I navigated to Microsoft Entra ID → Conditional Access → Policies → New Policy.
