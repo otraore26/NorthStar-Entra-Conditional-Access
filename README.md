@@ -174,6 +174,11 @@ Using group-based assignments simplifies access management by allowing future HR
 
 <img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/MFA%20Conditional%20Access%20Policy%20Setup.png">
 
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/630fca57f1bda301953b3c9223937f94f47860a1/Images/3-2%20Inside%20Countries%20locations.webp">
+
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/630fca57f1bda301953b3c9223937f94f47860a1/Images/3-3%20Name%20Countries.webp">
+
+
 Step 4 – Configure Target Resources
 I navigated to Target Resources → Resources (formerly cloud apps) → Select Resources.
 
