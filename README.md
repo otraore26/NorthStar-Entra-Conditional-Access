@@ -925,6 +925,79 @@ when accessing corporate resources.
 <img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/75387241d8d3c134fcd0d65ce779de4628b1bdc8/Images/Privacy-edited%20Conditional%20Access%20policies.png">
 Pending implementation.
 
+#### Step 15 – Final Implementation Summary and Ticket Resolution
+
+Following the implementation and review of the Conditional
+Access policy, I documented the configuration, authentication
+findings, and geographic sign-in investigation.
+
+#### Implementation Summary
+
+| Configuration | Status |
+|---|---|
+| Finance Group Membership Verification | ⚫ Completed |
+| Named Location Creation | ⚫ Completed |
+| Conditional Access Policy Creation | ⚫ Completed |
+| Finance Security Group Assignment | ⚫ Completed |
+| Office 365 Resource Assignment | ⚫ Completed |
+| Network Configuration | ⚫ Configured |
+| Block Access Grant Control | ⚫ Configured |
+| Report-Only Deployment | ⚫ Successful |
+| MFA Authentication Verification | ⚫ Successful |
+| Sign-In Log Investigation | ⚫ Completed |
+| Conditional Access Evaluation Review | ⚫ Completed |
+
+#### Ticket Resolution
+
+| Configuration | Details |
+|---|---|
+| Ticket ID | CHG0010052 |
+| Assigned To | Ousmane Traore |
+| Role | IAM Engineer |
+| Affected User | Karen Mills |
+| Department | Finance |
+| Policy Name | CA-002-Block-Outside-USA-Cyprus |
+| Deployment Mode | Report-only |
+| Implementation Date | December 29, 2026 |
+| Configuration Phase | ⚫ Completed |
+
+#### Work Notes
+
+Successfully created and deployed a geographic Conditional
+Access policy in Microsoft Entra ID targeting the
+Finance-Users security group and Office 365 resources.
+
+Configured a named location for the United States and
+Cyprus and selected the Block access grant control.
+
+Reviewed international sign-in activity, investigated
+authentication details, verified MFA satisfaction, and
+analyzed Conditional Access policy evaluation results.
+
+The policy was deployed in Report-only mode to support
+controlled testing and minimize business disruption.
+
+#### Resolution
+
+The Conditional Access configuration and Report-only
+deployment were successfully completed.
+
+Before production enforcement, the additional network
+exclusion must be reviewed and geographic restrictions
+validated against Office 365 sign-in events.
+
+#### Skills Demonstrated
+
+- Microsoft Entra ID Administration
+- Identity and Access Management (IAM)
+- Conditional Access Policy Configuration
+- Geographic Access Restrictions
+- Named Locations Management
+- Multifactor Authentication (MFA)
+- Group-Based Access Management
+- Sign-In Log Analysis
+- Zero Trust Security Principles
+- Change Management and Documentation
 ---
 
 ### Scenario 04 – The Shift Handoff
