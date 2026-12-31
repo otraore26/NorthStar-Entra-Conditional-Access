@@ -445,7 +445,7 @@ I also maintained the policy in **Report-only** mode to allow
 for testing and validation before enforcement.
 
 #### Implementation Evidence
-
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/4-Create%20Conditional-Access-Policy.webp">
 
 #### Step 5 – Assign the Finance Security Group
 
@@ -482,6 +482,8 @@ security group automatically fall within the policy's scope.
 It also prevents the geographic restriction from affecting
 users outside the Finance-Users security group.
 
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/5-Select-Finance-Users.webp">
+
 #### Step 6 – Verify Finance Security Group Assignment
 
 After selecting the Finance-Users security group, I returned
@@ -514,6 +516,8 @@ unintended access restrictions across other departments.
 After validating the group assignment, I proceeded to
 **Target resources** to configure Office 365 as the
 application protected by the policy.
+
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/6-Verify-Finance-Group-Assignment.webp">
 
 
 #### Step 7 – Configure Target Resources (Office 365)
@@ -561,6 +565,7 @@ with the business requirements while limiting its impact
 on unrelated enterprise applications.
 
 #### Implementation Evidence
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/7-Select-Office365-Target-Resources.webp">
 
 #### Step 8 – Verify Office 365 Target Resource Assignment
 
@@ -597,6 +602,9 @@ to the **Network** section to configure geographic access
 restrictions based on the approved countries.
 
 #### Implementation Evidence
+
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/8-Verify-Office365-Assignement.webp">
+
 
 #### Step 9 – Configure Network and Geographic Access Restrictions
 
@@ -656,6 +664,10 @@ financial resources based on approved geographic locations.
 
 #### Implementation Evidence
 
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/9-Configure-Geographic-Restriction.webp">
+
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/9-1-Select-Networks.webp">
+
 #### Step 10 – Configure Grant Controls (Block Access)
 
 After configuring the network conditions, I proceeded to
@@ -699,6 +711,11 @@ information, including:
 I maintained the policy in **Report-only** mode to evaluate
 its potential impact and identify unintended access
 restrictions before enabling enforcement.
+
+#### Implementation Evidence
+
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/10-%20Configure-Block-Access.webp">
+
 
 #### Step 11 – Review Conditional Access Policy Configuration
 
@@ -752,6 +769,8 @@ This approach allows me to:
 
 #### Implementation Evidence
 
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/11-Review-Conditional-Access-Policy.webp">
+
 #### Step 12 – Verify Conditional Access Policy Creation
 
 After creating the Conditional Access policy, I returned
@@ -802,6 +821,9 @@ Conditional Access What If tool and reviewing Microsoft
 Entra ID sign-in logs before enabling enforcement.
 
 #### Implementation Evidence
+
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/12-Verify%20Conditional%20Access%20Policy%20Creation.webp">
+
 #### Step 13 – Investigate Authentication and Sign-In Details
 
 After reviewing Karen Mills' sign-in activity, I selected
@@ -844,6 +866,8 @@ and security requirements are satisfied.
 | 🌍 All Other Countries | 🔴 Blocked upon enforcement |
 
 #### Implementation Evidence
+
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/13-karen-Mills-sign-In-Logos.webp">
 
 #### Step 14 – Review Sign-In Activity and MFA Authentication
 
@@ -914,7 +938,7 @@ Geographic enforcement for Office 365 requires separate
 validation through the Conditional Access policy results.
 
 #### Implementation Evidence
-
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/2613ce740b070297491c38a2c6a40370016df8a5/Images/14-Karen%20Mills-Sign-In-Details.webp">
 ---
 
 
