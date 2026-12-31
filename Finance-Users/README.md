@@ -730,7 +730,61 @@ policy evaluated the authentication request as expected.
 
 <img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/01ba6d499c2148037c3750a8c12ce3abee6793c4/Images/15-Karen-Mills-aGeographic-Location.webp">
 
+### Step 14 – Investigate Device Information and Compliance Status
 
+As part of my sign-in investigation, I reviewed the device
+information associated with Karen Mills' authentication
+attempt to identify additional security concerns.
+
+I navigated to:
+
+**Microsoft Entra ID → Users → Sign-in logs → Activity Details → Device info**
+
+I reviewed the browser, operating system, device management
+status, and compliance status associated with the sign-in event.
+
+#### Device Investigation Findings
+
+| Attribute | Details |
+|---|---|
+| User | Karen Mills |
+| Department | Finance |
+| Geographic Location | Mersin, Türkiye |
+| Browser | Microsoft Edge 159.0.0 |
+| Operating System | Windows 10 |
+| Device ID | Not provided |
+| Device Compliant | 🔴 No |
+| Device Managed | 🔴 No |
+| Join Type | Not provided |
+
+#### Security Findings
+
+During my investigation, I identified three security concerns.
+
+- The sign-in originated from an unapproved geographic location.
+- Microsoft Entra ID reported the device as unmanaged.
+- Microsoft Entra ID reported the device as non-compliant.
+
+These findings highlight the importance of evaluating
+multiple identity and device security signals when protecting
+sensitive financial resources.
+
+Although the current Conditional Access policy focuses on
+geographic restrictions, the device information provides
+additional context for assessing potential security risks.
+
+#### Security Recommendation
+
+I recommend implementing an additional Conditional Access
+policy requiring compliant devices to access sensitive
+corporate resources.
+
+This recommendation supports the Zero Trust principles of
+explicit verification and least-privilege access.
+
+#### Implementation Evidence
+
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/3f8773f454b8664be9ea326a940bd9c1aab0daf0/Images/16-Device-Info.webp">
 
 ---
 
