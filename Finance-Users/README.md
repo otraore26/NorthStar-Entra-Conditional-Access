@@ -730,7 +730,7 @@ policy evaluated the authentication request as expected.
 
 <img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/01ba6d499c2148037c3750a8c12ce3abee6793c4/Images/15-Karen-Mills-aGeographic-Location.webp">
 
-### Step 14 – Investigate Device Information and Compliance Status
+### Step 16 – Investigate Device Information and Compliance Status
 
 As part of my sign-in investigation, I reviewed the device
 information associated with Karen Mills' authentication
@@ -785,6 +785,68 @@ explicit verification and least-privilege access.
 #### Implementation Evidence
 
 <img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/3f8773f454b8664be9ea326a940bd9c1aab0daf0/Images/16-Device-Info.webp">
+
+### Step 17 – Evaluate Conditional Access Policies
+
+As part of my security investigation, I reviewed the
+Conditional Access policies evaluated during Karen Mills'
+sign-in attempt from Mersin, Türkiye.
+
+I navigated to:
+
+**Microsoft Entra ID → Users → Sign-in logs → Activity Details → Conditional Access**
+
+The objective was to identify which security policies were
+applied during authentication and determine whether the
+configured access controls were satisfied.
+
+#### Conditional Access Evaluation Results
+
+| Policy | Grant Control | Result |
+|---|---|---|
+| MFA Policy 1 | Require MFA | 🟢 Success |
+| MFA Policy 2 | Require MFA | 🟢 Success |
+| MFA Policy 3 | Require MFA | ⚪ Not Applied |
+| Block legacy authentication | Block | ⚪ Not Applied |
+
+#### Investigation Findings
+
+During my investigation, I observed the following results.
+
+- Two multifactor authentication policies were successfully satisfied.
+- One additional MFA policy was not applicable to the sign-in.
+- The legacy authentication blocking policy was not applied.
+- The custom geographic restriction policy was not displayed
+  in the Conditional Access tab.
+
+#### Security Analysis
+
+Although the MFA requirements were satisfied, successful
+authentication alone does not establish that a sign-in
+originates from an approved geographic location.
+
+The sign-in investigation identified multiple security
+factors requiring further evaluation.
+
+| Security Signal | Result |
+|---|---|
+| User | Karen Mills |
+| Department | Finance |
+| Geographic Location | 🇹🇷 Türkiye |
+| Approved Geographic Location | 🔴 No |
+| MFA Requirements | 🟢 Satisfied |
+| Device Managed | 🔴 No |
+| Device Compliant | 🔴 No |
+| Geographic Policy Evaluation | 🟡 Pending Verification |
+
+These findings demonstrate the importance of implementing
+multiple layers of security controls, including multifactor
+authentication, geographic restrictions, and device compliance.
+
+#### Implementation Evidence
+
+
+<img width="1000" alt="image" src="https://github.com/otraore26/NorthStar-Entra-Conditional-Access/blob/052fa3f0a450fb993154d12a76c472c2051a1a13/Images/17-Conditional-Access-Evaluation.webp">
 
 ---
 
